@@ -1,1 +1,1 @@
-# jaymayde.github.io
+# MAYDE Beauty
